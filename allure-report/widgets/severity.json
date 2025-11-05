@@ -1,0 +1,1 @@
+[{"uid":"ddc24acc7c7c3e86","name":"Тестирование оформления заказа","time":{"start":1760866011540,"stop":1760866023110,"duration":11570},"status":"broken","severity":"normal"},{"uid":"75cb47c50c2c2c74","name":"Тестирование сложения в калькуляторе","time":{"start":1760865958991,"stop":1760866005335,"duration":46344},"status":"passed","severity":"critical"}]
